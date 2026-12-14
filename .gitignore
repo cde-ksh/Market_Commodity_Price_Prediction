@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.streamlit/credentials.toml
+
+# Large generated CSV (use .parquet instead)
+data/future_forecasts_3_12_months.csv
